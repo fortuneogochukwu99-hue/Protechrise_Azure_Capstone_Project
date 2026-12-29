@@ -32,8 +32,11 @@
 
 -**Status:** Done
 
-**Summary:** I logged into my azure portal and first created a virtual network called "vnet-protech-capstone" then I went back to the homepage and created a virtual machine called "Vm-protech-capstone" . I used password authentication instead of SSH public key and used the vnet I created earlier as the virtual network instead of the default there.
+**Summary:** I logged into my azure portal and first created a virtual network called "vnet-protech-capstone" then I went back to the homepage and created a virtual machine called "Vm-protech-capstone" . I used password authentication instead of SSH public key and used the vnet I created earlier as the virtual network instead of the default there. All resources were provisioned within the resource group created earlier
+
 
 ![Task 3 virtual machine overview page](protech-capstone-VM(overview).png)
+
+
 ![Task 3 virtual machine redacted inside page](protech-capstone-VM(inside).png)
   
