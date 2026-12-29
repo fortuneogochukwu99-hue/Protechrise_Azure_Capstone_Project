@@ -66,4 +66,9 @@
 ![Task 6 flask app running](protech-capstone-webapp-task06.png)
 
 ![Task 6 health status](protech-capstone-health-task06.png)
+
+
+### Task 7:View Metrics and create an alert
+**Status:** Done
+**Summary:** I navigated to monitoring section of one of the resources in my resource group which is the virtual machine .I clicked on the metrics part and viewed the performance of the VM. I also created an alert rule named "alert-webapp-protech-capstone" with fixed guidelines .Screenshots are shown below
   
