@@ -75,4 +75,13 @@
 ![evidence for task 7](protech-capstone-task07-metric.png)
 ![evidence for task7](protech-capstone-correctalert.png)
 
+### Task 8 : Troubleshoot and retest
+**Status:** Done
+**Summary:** In this section, I encountered a problem 'symptom' in which I was receiving a 404 error when I provisioned a web app. The screenshot is displayed below
+
+![evidence for task 8](protech-capstone-troubleshoot.png)
+
+I had to go back to my "app.py" file and CHECK my code . I finally detected the CAUSE which was the fact that I didn't create a flask route in the code and that my code wasnt properly deployed within my Azure portal meaning my github wasn't linked with my azure portal. I corrected  that and the result is shown below
+
+![evidence for task8](protech-capstone-health-task06.png)
   
