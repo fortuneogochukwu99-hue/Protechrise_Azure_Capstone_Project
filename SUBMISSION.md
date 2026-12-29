@@ -47,4 +47,14 @@
 
 ![Task 4 VM inspection](protech-capstone-task04.png)
 
+
+### Task 5: Store a file in private blob storage
+**Status:** Done
+
+**Summary:** I created a storage account named "blobstoragetask05" and I made sure the "enable anonymous access" was not enabled. After provisioning, I navigated to the configuration settings to make sure everything was in private. I also navigated to 'Data storage' and under containers, I created a blob container and made sure it wasn't enabling anonymous access. I uploaded a Zohocrm.png document into it. I tested authorized access by trying to download it which proved successful then I copied the URL and opened in an incognito tab to test the anonymous access . Screenshots are displayed below
+
+![Task 5 Authorized download](protech-capstone-blob-task05.png)
+
+![Task 5 denied access](protech-capstone-deny-task05.png)
+
   
