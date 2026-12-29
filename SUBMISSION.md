@@ -71,4 +71,8 @@
 ### Task 7:View Metrics and create an alert
 **Status:** Done
 **Summary:** I navigated to monitoring section of one of the resources in my resource group which is the virtual machine .I clicked on the metrics part and viewed the performance of the VM. I also created an alert rule named "alert-webapp-protech-capstone" with fixed guidelines .Screenshots are shown below
+
+![evidence for task 7](protech-capstone-task07-metric.png)
+![evidence for task7](protech-capstone-correctalert.png)
+
   
