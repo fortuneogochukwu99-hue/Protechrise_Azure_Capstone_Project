@@ -39,4 +39,12 @@
 
 
 ![Task 3 virtual machine redacted inside page](protech-capstone-VM(inside).png)
+
+### Task 4: Inspect the VM network
+**Status:** Done
+
+**Summary:** The Virtual machine "Vm-protech-capstone" connects to Azure cloud via the primary NIC IP address which is a subnet of the virtual network "vnet-protech-capstone".An NSG is also created within the VM to act as a firewall to inbound and outbound traffic. I deleted the SSH port 22 in order to block internet access as stipulated with a screenshot confirming it below.
+
+![Task 4 VM inspection](protech-capstone-task04.png)
+
   
