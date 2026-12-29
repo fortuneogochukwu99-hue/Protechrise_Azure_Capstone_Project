@@ -13,7 +13,7 @@
 -**Summary:** I cloned the repository on my Vscode terminal using ' git clone <github repo url>'
 
 -**CLI Command:**
-'az login --tenant <tenant-id>' 
+'az login --tenant <tenant,id>' 
 
   ![Task 1 Subscription evidence](Protech_Capstone-project-Subscription-task1.png)
   
