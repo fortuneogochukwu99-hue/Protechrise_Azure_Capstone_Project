@@ -63,7 +63,7 @@
 
 **Summary:** I created a web app under the Azure web app service. It is named "capstone-webapp". Next, I uploaded a flask code on a file named "app.py" on my VScode then committed it to my github repo. I now navigated to deployment center within my Web app environment and under the Settings section ,I successfully connected my github and with this, I can successfully deploy my flask app code on azure.I successfully tested if the web app by copuing the default domain address and testing it in an incognito tab . Screenshots are shown below
 
-![Task 6 flask app running](protech-capstone-webapp-task06)
+![Task 6 flask app running](protech-capstone-webapp-task06.png)
 
-![Task 6 health status](protech-capstone-health-task06)
+![Task 6 health status](protech-capstone-health-task06.png)
   
