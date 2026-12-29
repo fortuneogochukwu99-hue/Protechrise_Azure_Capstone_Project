@@ -92,4 +92,7 @@ I had to go back to my "app.py" file and CHECK my code . I finally detected the 
 **Answer:** The recovery point as shown in the screenshot below is an Os disk and data at the time of the backup.I would verify a restored backup by creating another resource group and provisioning this backup within that newly created resource group. If it works , then its a success. 
 
 ![evidence for task 9](protech-capstone-task9.png)
+
+### Task 10: Architectural Diagram
+![evidence for task 10](
   
