@@ -27,4 +27,13 @@
   
 "az group create --name rg-protech-capstone-project --location swedencentral --tags Owner=Fortune CostCenter=Dev"
 ![Task 2 resource group evidence](Protech-capstone-resourcegroup.png)
+
+### Task 3: Deploy a Linux virtual machine
+
+-**Status:** Done
+
+**Summary:** I logged into my azure portal and first created a virtual network called "vnet-protech-capstone" then I went back to the homepage and created a virtual machine called "Vm-protech-capstone" . I used password authentication instead of SSH public key and used the vnet I created earlier as the virtual network instead of the default there.
+
+![Task 3 virtual machine overview page](protech-capstone-VM(overview).png)
+![Task 3 virtual machine redacted inside page](protech-capstone-VM(inside).png)
   
