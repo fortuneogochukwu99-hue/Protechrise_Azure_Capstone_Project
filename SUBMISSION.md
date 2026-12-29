@@ -20,8 +20,10 @@
   ### Task 2: Create and Tag Resource group
   -**Status:** Done
   **Summary:** I created a resource group named "rg-protech-capstone-project" using a CLI command and I also added tags of owner- Fortune and CostCenter -Dev
+
+  
   **CLI Command:**
-  '''bash
+  
   
 "az group create --name rg-protech-capstone-project --location swedencentral --tags Owner=Fortune CostCenter=Dev"
 ![Task 2 resource group evidence](Protech-capstone-resourcegroup.png)
