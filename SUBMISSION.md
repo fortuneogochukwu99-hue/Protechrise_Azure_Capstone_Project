@@ -84,4 +84,12 @@
 I had to go back to my "app.py" file and CHECK my code . I finally detected the CAUSE which was the fact that I didn't create a flask route in the code and that my code wasnt properly deployed within my Azure portal meaning my github wasn't linked with my azure portal. I corrected  that and the result is shown below
 
 ![evidence for task8](protech-capstone-health-task06.png)
+
+### Task 9: Backup one Workload
+**Status:** Done
+**Summary:** In this section,I used a linux VM as my workload . I created a Backup and after that I clicked on the "Backup now" to trigger the backup. A restore point was created named "AzureBackup-2026..."
+
+**Answer:** The recovery point as shown in the screenshot below is an Os disk and data at the time of the backup.I would verify a restored backup by creating another resource group and provisioning this backup within that newly created resource group. If it works , then its a success. 
+
+![evidence for task 9](protech-capstone-task9.png)
   
